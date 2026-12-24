@@ -14,11 +14,20 @@ Numa is an editorial opportunity and discount discovery app built with Flutter a
 
 ## Mockups
 
-| | |
-| :-: | :-: |
-| <img src="screenshots/splash.webp" width="220" alt="Splash screen"> | <img src="screenshots/auth.webp" width="220" alt="Authentication screen"> |
-| <img src="screenshots/opportunities.webp" width="220" alt="Opportunities screen"> | <img src="screenshots/discounts.webp" width="220" alt="Discounts screen"> |
-| <img src="screenshots/saved.webp" width="220" alt="Saved tracker"> | <img src="screenshots/home.webp" width="220" alt="Home screen"> |
+<table align="center">
+  <tr>
+    <td align="center"><img src="screenshots/splash.webp" width="320" alt="Splash screen"></td>
+    <td align="center"><img src="screenshots/auth.webp" width="320" alt="Authentication screen"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/opportunities.webp" width="320" alt="Opportunities screen"></td>
+    <td align="center"><img src="screenshots/discounts.webp" width="320" alt="Discounts screen"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/saved.webp" width="320" alt="Saved tracker"></td>
+    <td align="center"><img src="screenshots/home.webp" width="320" alt="Home screen"></td>
+  </tr>
+</table>
 
 ## Highlights
 
