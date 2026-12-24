@@ -16,16 +16,16 @@ Numa is an editorial opportunity and discount discovery app built with Flutter a
 
 <table align="center">
   <tr>
-    <td align="center"><img src="screenshots/splash.webp" width="320" alt="Splash screen"></td>
-    <td align="center"><img src="screenshots/auth.webp" width="320" alt="Authentication screen"></td>
+    <td align="center"><img src="screenshots/splash.webp" width="260" alt="Splash screen"></td>
+    <td align="center"><img src="screenshots/auth.webp" width="260" alt="Authentication screen"></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/opportunities.webp" width="320" alt="Opportunities screen"></td>
-    <td align="center"><img src="screenshots/discounts.webp" width="320" alt="Discounts screen"></td>
+    <td align="center"><img src="screenshots/opportunities.webp" width="260" alt="Opportunities screen"></td>
+    <td align="center"><img src="screenshots/discounts.webp" width="260" alt="Discounts screen"></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/saved.webp" width="320" alt="Saved tracker"></td>
-    <td align="center"><img src="screenshots/home.webp" width="320" alt="Home screen"></td>
+    <td align="center"><img src="screenshots/saved.webp" width="260" alt="Saved tracker"></td>
+    <td align="center"><img src="screenshots/home.webp" width="260" alt="Home screen"></td>
   </tr>
 </table>
 
