@@ -2,19 +2,23 @@
 
 **Scholarships, jobs, grants, and discounts in one distraction-free app.**
 
-[![Google Play](https://img.shields.io/badge/Google%20Play-Download-153B2E?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.numa_app)
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.numa_app">
+    <img src="https://img.shields.io/badge/Google%20Play-Download-153B2E?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play">
+  </a>
+</p>
 
 > This repository is a project showcase. The source code is private.
 
 Numa is an editorial opportunity and discount discovery app built with Flutter and Firebase. Admins curate the listings, and users browse, save and track what matters to them. Numa never submits applications or processes payments on a user's behalf.
 
-<!-- Screenshots: add images to a screenshots/ folder, then remove these comment markers.
-## Screenshots
+## Mockups
 
-| Home | Explore | Details | Saved |
-| :-: | :-: | :-: | :-: |
-| <img src="screenshots/home.png" width="200" alt="Home screen"> | <img src="screenshots/explore.png" width="200" alt="Explore screen"> | <img src="screenshots/details.png" width="200" alt="Opportunity details"> | <img src="screenshots/saved.png" width="200" alt="Saved tracker"> |
--->
+| | |
+| :-: | :-: |
+| <img src="screenshots/splash.webp" width="220" alt="Splash screen"> | <img src="screenshots/auth.webp" width="220" alt="Authentication screen"> |
+| <img src="screenshots/opportunities.webp" width="220" alt="Opportunities screen"> | <img src="screenshots/discounts.webp" width="220" alt="Discounts screen"> |
+| <img src="screenshots/saved.webp" width="220" alt="Saved tracker"> | <img src="screenshots/home.webp" width="220" alt="Home screen"> |
 
 ## Highlights
 
